@@ -1,0 +1,29 @@
+.water-effect {
+  background: rgba(255, 255, 255, 0.1);
+  background-image: 
+    radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.2) 0%, transparent 70%),
+    radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.15) 0%, transparent 70%),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.1) 0,
+      rgba(255, 255, 255, 0.1) 2px,
+      transparent 3px,
+      transparent 8px
+    );
+  background-size: 200% 200%;
+  animation: waterMove 6s ease-in-out infinite;
+  mix-blend-mode: overlay;
+  filter: blur(1px);
+}
+
+@keyframes waterMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
